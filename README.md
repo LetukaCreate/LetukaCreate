@@ -1,4 +1,4 @@
-Hi, I'm Cozmos 👋
+Hi, I'm Letuka Mokoena👋
 
 Aspiring Network Engineer | Computer Science Graduate | Cisco Networking Student
 
